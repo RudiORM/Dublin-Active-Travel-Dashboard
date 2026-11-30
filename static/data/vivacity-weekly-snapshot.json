@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "granularity": "P1W",
-  "generatedAtUtc": "2026-11-23T19:06:43Z",
-  "historyWeeks": 60,
+  "generatedAtUtc": "2026-11-30T20:03:25Z",
+  "historyWeeks": 61,
   "yoyCompareMonths": {
     "prior": "2025-10",
     "current": "2026-10"
   },
   "dateRange": {
     "from": "2025-10-01T00:00:00Z",
-    "to": "2026-11-23T00:00:00Z"
+    "to": "2026-11-30T00:00:00Z"
   },
   "sensorCount": 37,
   "sensors": {
@@ -320,6 +320,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 31515,
           "bike": 2052
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 32835,
+          "bike": 2188
         }
       ]
     },
@@ -630,6 +635,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 61471,
           "bike": 1350
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 65215,
+          "bike": 1476
         }
       ]
     },
@@ -940,6 +950,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 68421,
           "bike": 2103
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 74173,
+          "bike": 2149
         }
       ]
     },
@@ -1251,6 +1266,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 60492,
           "bike": 3424
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 65577,
+          "bike": 3522
         }
       ]
     },
@@ -1561,6 +1581,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 25387,
           "bike": 1667
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 24867,
+          "bike": 1785
         }
       ]
     },
@@ -1872,6 +1897,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 59040,
           "bike": 1736
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 50584,
+          "bike": 1713
         }
       ]
     },
@@ -2184,6 +2214,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 27453,
           "bike": 1286
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 25646,
+          "bike": 1223
         }
       ]
     },
@@ -2493,6 +2528,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 19589,
           "bike": 434
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 21885,
+          "bike": 539
         }
       ]
     },
@@ -2900,6 +2940,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 3616,
           "bike": 461
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 3545,
+          "bike": 437
         }
       ]
     },
@@ -3211,6 +3256,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 1595,
           "bike": 1852
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 1557,
+          "bike": 1856
         }
       ]
     },
@@ -3525,6 +3575,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 96845,
           "bike": 19698
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 90593,
+          "bike": 19093
         }
       ]
     },
@@ -3808,6 +3863,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 23522,
           "bike": 20245
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 23055,
+          "bike": 19126
         }
       ]
     },
@@ -4093,6 +4153,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 16858,
           "bike": 9644
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 15851,
+          "bike": 8839
         }
       ]
     },
@@ -4405,6 +4470,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 7204,
           "bike": 12480
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 6821,
+          "bike": 11667
         }
       ]
     },
@@ -4700,6 +4770,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 363,
           "bike": 5811
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 302,
+          "bike": 5075
         }
       ]
     },
@@ -4954,6 +5029,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 1381,
           "bike": 849
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 1223,
+          "bike": 784
         }
       ]
     },
@@ -5263,6 +5343,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 2111,
           "bike": 1020
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 2066,
+          "bike": 1026
         }
       ]
     },
@@ -5562,6 +5647,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 1716,
           "bike": 176
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 1968,
+          "bike": 223
         }
       ]
     },
@@ -5984,6 +6074,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 4792,
           "bike": 946
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 4819,
+          "bike": 1007
         }
       ]
     },
@@ -6134,6 +6229,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 33494,
           "bike": 12670
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 35536,
+          "bike": 12450
         }
       ]
     },
@@ -6205,6 +6305,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 4845,
           "bike": 762
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 4429,
+          "bike": 624
         }
       ]
     },
@@ -6278,6 +6383,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 8137,
           "bike": 1036
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 7628,
+          "bike": 988
         }
       ]
     },
@@ -6347,6 +6457,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 3025,
           "bike": 374
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 3265,
+          "bike": 362
         }
       ]
     },
@@ -6419,6 +6534,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 12391,
           "bike": 1193
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 10729,
+          "bike": 1480
         }
       ]
     },
@@ -6490,6 +6610,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 1971,
           "bike": 332
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 1913,
+          "bike": 388
         }
       ]
     },
@@ -6560,6 +6685,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 7391,
           "bike": 913
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 6827,
+          "bike": 780
         }
       ]
     },
@@ -6630,6 +6760,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 8013,
           "bike": 483
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 7553,
+          "bike": 436
         }
       ]
     },
@@ -6702,6 +6837,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 26139,
           "bike": 1106
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 26652,
+          "bike": 1093
         }
       ]
     },
@@ -6770,6 +6910,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 23963,
           "bike": 563
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 22251,
+          "bike": 523
         }
       ]
     },
@@ -6836,6 +6981,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 6952,
           "bike": 270
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 6561,
+          "bike": 255
         }
       ]
     },
@@ -6904,6 +7054,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 9880,
           "bike": 483
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 9457,
+          "bike": 495
         }
       ]
     },
@@ -6970,6 +7125,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 1670,
           "bike": 601
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 1645,
+          "bike": 629
         }
       ]
     },
@@ -7038,6 +7198,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 43309,
           "bike": 1060
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 42178,
+          "bike": 1025
         }
       ]
     },
@@ -7109,6 +7274,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 286,
           "bike": 193
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 297,
+          "bike": 207
         }
       ]
     },
@@ -7182,6 +7352,11 @@
           "weekKey": "2026-11-16",
           "pedestrian": 12121,
           "bike": 1071
+        },
+        {
+          "weekKey": "2026-11-23",
+          "pedestrian": 11929,
+          "bike": 1113
         }
       ]
     }

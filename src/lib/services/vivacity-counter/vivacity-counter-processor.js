@@ -304,10 +304,13 @@ export function processVivacityCounterTimeSeriesData(timeSeriesData) {
 	
 	const { countlineIds, dateRange } = timeSeriesData;
 	
+	// Days with any counts — averages use these so a new (or offline) sensor isn't divided by empty days
+	const daysWithCounts = hasHourlyData ? vivacityDaysWithCounts(timeSeriesData.hourly_7days) : null;
+
 	// Process hourly data (now aggregated, no countline ID needed)
 	let hourlyAverages = null;
 	if (hasHourlyData) {
-		hourlyAverages = processHourlyDataVivacityAggregated(timeSeriesData.hourly_7days);
+		hourlyAverages = processHourlyDataVivacityAggregated(timeSeriesData.hourly_7days, daysWithCounts);
 	} else if (hasLegacyData) {
 		// For legacy data, try to use first countline ID if available
 		const legacyCountlineId = countlineIds && countlineIds[0];
@@ -423,6 +426,7 @@ export function processVivacityCounterTimeSeriesData(timeSeriesData) {
 			daysOfData: dateRange?.hourly ? 
 				Math.ceil((new Date(dateRange.hourly.to) - new Date(dateRange.hourly.from)) / (1000 * 60 * 60 * 24)) : 
 				(dateRange ? Math.ceil((new Date(dateRange.to) - new Date(dateRange.from)) / (1000 * 60 * 60 * 24)) : 0),
+			daysWithCounts: daysWithCounts ? daysWithCounts.size : 0,
 			pedestrianPercentage: pedestrianPercentage,
 			cyclistPercentage: cyclistPercentage,
 			totalPedestrianCount: totalPedestrianCount,
@@ -770,11 +774,31 @@ function processMonthlyData(monthlyData) {
  * @param {Array} hourlyDataArray - Aggregated hourly data array
  * @returns {Object} Processed hourly averages by travel mode
  */
-function processHourlyDataVivacityAggregated(hourlyDataArray) {
+/**
+ * UTC days (YYYY-MM-DD) on which the sensor recorded any pedestrians or cyclists.
+ * @param {Array<{ from?: string, pedestrian?: number, cyclist?: number }>} hourlyDataArray
+ * @returns {Set<string>}
+ */
+function vivacityDaysWithCounts(hourlyDataArray) {
+	const days = new Set();
+	if (!Array.isArray(hourlyDataArray)) return days;
+	for (const row of hourlyDataArray) {
+		if (row?.from && (row.pedestrian || 0) + (row.cyclist || 0) > 0) {
+			days.add(new Date(row.from).toISOString().split('T')[0]);
+		}
+	}
+	return days;
+}
+
+/**
+ * @param {Array<object>} hourlyDataArray
+ * @param {Set<string> | null} [daysWithCounts] only average over these days (all days when omitted)
+ */
+function processHourlyDataVivacityAggregated(hourlyDataArray, daysWithCounts = null) {
 	if (!Array.isArray(hourlyDataArray)) {
 		return null;
 	}
-	
+
 	
 	// Initialize hourly totals for each hour (0-23)
 	const hourlyTotals = {
@@ -794,7 +818,10 @@ function processHourlyDataVivacityAggregated(hourlyDataArray) {
 		const date = new Date(from);
 		const hour = date.getHours();
 		const dayKey = date.toISOString().split('T')[0]; // Get YYYY-MM-DD for unique day tracking
-		
+		if (daysWithCounts && daysWithCounts.size > 0 && !daysWithCounts.has(dayKey)) {
+			return;
+		}
+
 		// Use the pre-aggregated totals (already combined clockwise + anticlockwise)
 		const pedestrianTotal = pedestrian || 0;
 		const cyclistTotal = cyclist || 0;

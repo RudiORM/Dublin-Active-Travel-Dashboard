@@ -81,11 +81,13 @@
 
 		const currentMode = vivacityCounterProvider.selectedMode;
 		const dataString = currentMode === 'pedestrian' ? 'totalPedestrianCount' : 'totalCyclistCount';
+		// Average over days the sensor was counting (up to 30), not a fixed 30
+		const days = selectedLocationTimeSeriesData.summary.daysWithCounts || 30;
 
 		return [
 			{
 				label: 'daily count',
-				value: Math.round(selectedLocationTimeSeriesData.summary[dataString] / 30).toLocaleString()
+				value: Math.round(selectedLocationTimeSeriesData.summary[dataString] / days).toLocaleString()
 			}
 		];
 	});
@@ -165,7 +167,7 @@
 				<DataCardSingle
 					title="Counts"
 					stats={dailyTotals}
-					explanation="Average daily count over the last 30 days from live hourly Vivacity API data (pedestrian or cycling modes only)."
+					explanation="Average daily count over the days with counts in the last 30 days, from live hourly Vivacity API data (pedestrian or cycling modes only)."
 					mode={selectedMode ? selectedMode : 'walking'}
 				/>
 

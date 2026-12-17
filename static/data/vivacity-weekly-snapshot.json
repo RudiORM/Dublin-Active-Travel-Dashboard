@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "granularity": "P1W",
-  "generatedAtUtc": "2026-12-15T03:17:51Z",
+  "generatedAtUtc": "2026-12-17T16:41:45Z",
   "historyWeeks": 59,
   "yoyCompareMonths": {
     "prior": "2025-11",
@@ -9,9 +9,9 @@
   },
   "dateRange": {
     "from": "2025-11-01T00:00:00Z",
-    "to": "2026-12-15T00:00:00Z"
+    "to": "2026-12-17T00:00:00Z"
   },
-  "sensorCount": 37,
+  "sensorCount": 39,
   "sensors": {
     "2158": {
       "sensorId": "2158",
@@ -318,8 +318,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 4964,
-          "bike": 357
+          "pedestrian": 14520,
+          "bike": 1004
         }
       ]
     },
@@ -628,8 +628,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 9566,
-          "bike": 232
+          "pedestrian": 29560,
+          "bike": 635
         }
       ]
     },
@@ -938,8 +938,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 11178,
-          "bike": 335
+          "pedestrian": 34321,
+          "bike": 954
         }
       ]
     },
@@ -1249,8 +1249,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 9641,
-          "bike": 523
+          "pedestrian": 28800,
+          "bike": 1639
         }
       ]
     },
@@ -1559,8 +1559,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 3840,
-          "bike": 284
+          "pedestrian": 11029,
+          "bike": 803
         }
       ]
     },
@@ -1870,8 +1870,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 7396,
-          "bike": 264
+          "pedestrian": 23819,
+          "bike": 677
         }
       ]
     },
@@ -2182,8 +2182,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 1966,
-          "bike": 167
+          "pedestrian": 6032,
+          "bike": 499
         }
       ]
     },
@@ -2491,8 +2491,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 2924,
-          "bike": 55
+          "pedestrian": 7040,
+          "bike": 168
         }
       ]
     },
@@ -2883,8 +2883,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 613,
-          "bike": 61
+          "pedestrian": 1690,
+          "bike": 189
         }
       ]
     },
@@ -3194,8 +3194,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 250,
-          "bike": 291
+          "pedestrian": 695,
+          "bike": 862
         }
       ]
     },
@@ -3508,8 +3508,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 13980,
-          "bike": 2947
+          "pedestrian": 41547,
+          "bike": 8833
         }
       ]
     },
@@ -3811,8 +3811,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 3800,
-          "bike": 3194
+          "pedestrian": 10387,
+          "bike": 9189
         }
       ]
     },
@@ -4116,8 +4116,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 2625,
-          "bike": 1544
+          "pedestrian": 7355,
+          "bike": 4503
         }
       ]
     },
@@ -4428,8 +4428,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 1064,
-          "bike": 1936
+          "pedestrian": 2953,
+          "bike": 5477
         }
       ]
     },
@@ -4738,8 +4738,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 54,
-          "bike": 847
+          "pedestrian": 151,
+          "bike": 2489
         }
       ]
     },
@@ -4992,8 +4992,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 235,
-          "bike": 158
+          "pedestrian": 639,
+          "bike": 406
         }
       ]
     },
@@ -5301,8 +5301,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 332,
-          "bike": 158
+          "pedestrian": 883,
+          "bike": 445
         }
       ]
     },
@@ -5605,8 +5605,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 289,
-          "bike": 35
+          "pedestrian": 935,
+          "bike": 99
         }
       ]
     },
@@ -6047,8 +6047,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 798,
-          "bike": 120
+          "pedestrian": 2278,
+          "bike": 347
         }
       ]
     },
@@ -6217,8 +6217,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 4523,
-          "bike": 1872
+          "pedestrian": 13654,
+          "bike": 5547
         }
       ]
     },
@@ -6308,8 +6308,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 903,
-          "bike": 96
+          "pedestrian": 2707,
+          "bike": 286
         }
       ]
     },
@@ -6401,8 +6401,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 1269,
-          "bike": 193
+          "pedestrian": 3566,
+          "bike": 500
         }
       ]
     },
@@ -6490,8 +6490,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 647,
-          "bike": 65
+          "pedestrian": 1961,
+          "bike": 192
         }
       ]
     },
@@ -6582,8 +6582,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 2333,
-          "bike": 222
+          "pedestrian": 7000,
+          "bike": 606
         }
       ]
     },
@@ -6673,8 +6673,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 316,
-          "bike": 52
+          "pedestrian": 824,
+          "bike": 139
         }
       ]
     },
@@ -6763,8 +6763,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 1422,
-          "bike": 182
+          "pedestrian": 3897,
+          "bike": 462
         }
       ]
     },
@@ -6853,8 +6853,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 1238,
-          "bike": 55
+          "pedestrian": 3517,
+          "bike": 156
         }
       ]
     },
@@ -6945,8 +6945,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 3972,
-          "bike": 145
+          "pedestrian": 11626,
+          "bike": 426
         }
       ]
     },
@@ -7033,8 +7033,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 3280,
-          "bike": 79
+          "pedestrian": 10120,
+          "bike": 223
         }
       ]
     },
@@ -7119,8 +7119,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 1048,
-          "bike": 41
+          "pedestrian": 3169,
+          "bike": 115
         }
       ]
     },
@@ -7207,8 +7207,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 1580,
-          "bike": 69
+          "pedestrian": 4632,
+          "bike": 195
         }
       ]
     },
@@ -7293,8 +7293,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 368,
-          "bike": 44
+          "pedestrian": 973,
+          "bike": 154
         }
       ]
     },
@@ -7381,8 +7381,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 6497,
-          "bike": 158
+          "pedestrian": 19155,
+          "bike": 455
         }
       ]
     },
@@ -7472,8 +7472,8 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 40,
-          "bike": 17
+          "pedestrian": 118,
+          "bike": 58
         }
       ]
     },
@@ -7565,8 +7565,52 @@
         },
         {
           "weekKey": "2026-12-14",
-          "pedestrian": 1939,
-          "bike": 145
+          "pedestrian": 5472,
+          "bike": 483
+        }
+      ]
+    },
+    "10606": {
+      "sensorId": "10606",
+      "countlineIds": [
+        "62625",
+        "62626",
+        "62627",
+        "62628",
+        "62622",
+        "62623",
+        "62624"
+      ],
+      "weekly": [
+        {
+          "weekKey": "2026-12-14",
+          "pedestrian": 381,
+          "bike": 703
+        }
+      ]
+    },
+    "10609": {
+      "sensorId": "10609",
+      "countlineIds": [
+        "62608",
+        "62609",
+        "62610",
+        "62611",
+        "62612",
+        "62613",
+        "62614",
+        "62615",
+        "62616",
+        "62617",
+        "62618",
+        "62619",
+        "62620"
+      ],
+      "weekly": [
+        {
+          "weekKey": "2026-12-14",
+          "pedestrian": 407,
+          "bike": 248
         }
       ]
     }

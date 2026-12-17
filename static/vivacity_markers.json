@@ -294,5 +294,21 @@
 		"long": -6.205206,
 		"pedestrian_total": 0,
 		"cyclist_total": 0
+	},
+	{
+		"name": "Suir Rd & Davitt Rd",
+		"sensor_id": "10606",
+		"lat": 53.336765,
+		"long": -6.306646,
+		"pedestrian_total": 0,
+		"cyclist_total": 0
+	},
+	{
+		"name": "Dolphin Rd & Slievenamon Rd",
+		"sensor_id": "10609",
+		"lat": 53.33638,
+		"long": -6.30608,
+		"pedestrian_total": 0,
+		"cyclist_total": 0
 	}
 ]
